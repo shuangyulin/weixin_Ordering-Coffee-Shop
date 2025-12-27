@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.dao.ZaixiandiancanDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.ZaixiandiancanEntity" id="zaixiandiancanMap">
+        <result property="yinpinmingcheng" column="yinpinmingcheng"/>
+        <result property="shangpinfenlei" column="shangpinfenlei"/>
+        <result property="yinpintupian" column="yinpintupian"/>
+        <result property="yinpinguige" column="yinpinguige"/>
+        <result property="wenredu" column="wenredu"/>
+        <result property="tiandu" column="tiandu"/>
+        <result property="kouwei" column="kouwei"/>
+        <result property="diqu" column="diqu"/>
+        <result property="tese" column="tese"/>
+        <result property="shipin" column="shipin"/>
+        <result property="suoxushicai" column="suoxushicai"/>
+        <result property="yinpinxiangqing" column="yinpinxiangqing"/>
+        <result property="shangjiariqi" column="shangjiariqi"/>
+        <result property="onelimittimes" column="onelimittimes"/>
+        <result property="alllimittimes" column="alllimittimes"/>
+        <result property="thumbsupnum" column="thumbsupnum"/>
+        <result property="crazilynum" column="crazilynum"/>
+        <result property="clicktime" column="clicktime"/>
+        <result property="clicknum" column="clicknum"/>
+        <result property="discussnum" column="discussnum"/>
+        <result property="totalscore" column="totalscore"/>
+        <result property="price" column="price"/>
+        <result property="onshelves" column="onshelves"/>
+        <result property="storeupnum" column="storeupnum"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.ZaixiandiancanVO" >
+		SELECT * FROM zaixiandiancan  zaixiandiancan         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.ZaixiandiancanVO" >
+		SELECT  zaixiandiancan.* FROM zaixiandiancan  zaixiandiancan 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.ZaixiandiancanView" >
+
+		SELECT  zaixiandiancan.* FROM zaixiandiancan  zaixiandiancan 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.ZaixiandiancanView" >
+		SELECT * FROM zaixiandiancan  zaixiandiancan <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>
